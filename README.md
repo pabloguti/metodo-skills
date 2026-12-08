@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#instalación-en-30-segundos"><img alt="Instalación en 30 s" src="https://img.shields.io/badge/instalación-30_segundos-34d399?style=for-the-badge"></a>
-  <a href="#las-skills"><img alt="Skills" src="https://img.shields.io/badge/skills_gratis-2-5b6cff?style=for-the-badge"></a>
+  <a href="#las-skills"><img alt="Skills" src="https://img.shields.io/badge/skills_gratis-8-5b6cff?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-c7cbe0?style=for-the-badge"></a>
   <img alt="Compatible" src="https://img.shields.io/badge/Claude_Code_·_OpenCode-compatible-ff5f6d?style=for-the-badge">
 </p>
@@ -69,6 +69,12 @@ Riesgo: anual.py usa lo mismo.
 |---|---|---|
 | [**`test-primero`**](skills/test-primero/SKILL.md) | Escribir el test **antes** que el código y verlo fallar por el motivo correcto. Un test que nunca ha estado en rojo no demuestra nada. | Gratis |
 | [**`depurar-con-metodo`**](skills/depurar-con-metodo/SKILL.md) | Reproducir antes de tocar, reducir al caso mínimo, `git bisect`, una hipótesis cada vez, arreglar la **causa** y dejar un test que vigile. | Gratis |
+| [**`revision-de-codigo`**](skills/revision-de-codigo/SKILL.md) | Revisar contra la intención, verificar antes de afirmar y dar un **veredicto**: aprobado, cambios o bloqueado, con fichero y línea. | Gratis |
+| [**`commit-y-pr`**](skills/commit-y-pr/SKILL.md) | Commits atómicos que explican el **porqué** y PRs que el revisor entiende. Detecta el `.env` que se iba a colar. | Gratis |
+| [**`subir-dependencias`**](skills/subir-dependencias/SKILL.md) | Actualizar por lotes, de menos a más riesgo, leyendo los breaking changes y con los tests en verde en cada paso. | Gratis |
+| [**`doc-desde-codigo`**](skills/doc-desde-codigo/SKILL.md) | README y arquitectura sacados del código real, **ejecutando cada comando** que documenta. | Gratis |
+| [**`auditoria-seguridad`**](skills/auditoria-seguridad/SKILL.md) | Secretos (también en el historial), inyecciones, permisos, datos personales en logs y dependencias. Solo hallazgos verificados. | Gratis |
+| [**`spec-a-tareas`**](skills/spec-a-tareas/SKILL.md) | De una idea a una spec con criterios **verificables** y tareas pequeñas trazadas a cada criterio. | Gratis |
 
 Cada skill incluye un **ejemplo resuelto paso a paso** en `skills/<nombre>/ejemplos/`.
 
@@ -101,20 +107,12 @@ No hace falta invocarlas: se activan solas cuando pides arreglar un bug o añadi
 
 Sin dependencias, sin servidores, sin claves. Solo Markdown que tu agente lee.
 
-## Próximamente: método Pro
+## Qué viene
 
-El pack completo para equipos que entregan a producción:
+Más skills con el mismo enfoque: menos fe, más evidencia.
 
-| Skill | Qué hace |
-|---|---|
-| `revision-de-codigo` | Revisión con veredicto (aprobado / cambios / bloqueado) y comentarios línea a línea |
-| `commit-y-pr` | Commits y descripciones de PR impecables a partir del diff |
-| `subir-dependencias` | Actualiza por lotes, lee los breaking changes y verifica con los tests |
-| `doc-desde-codigo` | README y documentación de arquitectura sacados del código real |
-| `auditoria-seguridad` | Secretos, inyecciones y dependencias vulnerables |
-| `spec-a-tareas` | De una idea en lenguaje natural a una especificación y una lista de tareas |
-
-**Dale a Watch → Custom → Releases** para enterarte el día que salga.
+- **¿Echas en falta alguna?** [Propónla en un issue](https://github.com/pabloguti/metodo-skills/issues/new) y cuéntame qué hace mal tu agente.
+- **Dale a Watch → Custom → Releases** para enterarte cuando salgan nuevas.
 
 ## Preguntas frecuentes
 
